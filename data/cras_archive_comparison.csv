@@ -1,0 +1,12 @@
+archive,method,merger,archived_wall_pred,replayed_wall_pred,change_wall_pred,archived_wall_tp,replayed_wall_tp,change_wall_tp,archived_wall_f1_pct,replayed_wall_f1_pct,change_wall_f1_pct,archived_total_wall_len_err_pct,replayed_total_wall_len_err_pct,change_total_wall_len_err_pct,archived_obs_f1_50mm,replayed_obs_f1_50mm,change_obs_f1_50mm,archived_obs_f1_100mm,replayed_obs_f1_100mm,change_obs_f1_100mm
+Original-25mm,Original,legacy,27,27,0.0,8,8,0.0,18.18,18.18,0.0,3.17,3.17,0.0,37.95,38.03,0.08,56.53,56.7,0.17
+Original-25mm,Original,current,27,57,30.0,8,7,-1.0,18.18,11.86,-6.32,3.17,72.42,69.25,37.95,37.71,-0.24,56.53,56.79,0.26
+Random-Exact-N,Random,legacy,25,25,0.0,11,11,0.0,25.58,25.58,0.0,9.97,9.97,0.0,39.0,39.14,0.14,55.39,55.7,0.31
+Random-Exact-N,Random,current,25,60,35.0,11,8,-3.0,25.58,13.22,-12.36,9.97,69.02,59.05,39.0,38.62,-0.38,55.39,58.16,2.77
+Fast-Uniform-Voxel,OldFast,legacy,26,26,0.0,11,11,0.0,25.29,25.29,0.0,7.98,7.98,0.0,37.45,37.19,-0.26,53.38,53.24,-0.14
+Fast-Uniform-Voxel,Fast,legacy,26,27,1.0,11,10,-1.0,25.29,22.73,-2.56,7.98,11.35,3.37,37.45,38.93,1.48,53.38,57.73,4.35
+Fast-Uniform-Voxel,Fast,current,26,62,36.0,11,7,-4.0,25.29,11.38,-13.91,7.98,81.82,73.84,37.45,36.55,-0.9,53.38,56.51,3.13
+LightMCAQ-v2,Light,legacy,26,26,0.0,8,8,0.0,18.39,18.39,0.0,13.65,13.65,0.0,37.94,38.05,0.11,55.79,55.76,-0.03
+LightMCAQ-v2,Light,current,26,61,35.0,8,6,-2.0,18.39,9.84,-8.55,13.65,70.64,56.99,37.94,36.62,-1.32,55.79,55.45,-0.34
+A-MCAQ,Arch,legacy,23,23,0.0,8,8,0.0,19.05,19.05,0.0,18.93,18.93,0.0,37.31,37.33,0.02,55.12,55.14,0.02
+A-MCAQ,Arch,current,23,61,38.0,8,5,-3.0,19.05,8.2,-10.85,18.93,71.15,52.22,37.31,36.13,-1.18,55.12,55.25,0.13

@@ -1,0 +1,75 @@
+{
+  "protocol_version": "w09_sum4re_prereg_v1",
+  "dataset": {
+    "name": "SUM4Re: The LiDAR dataset",
+    "concept_doi": "10.5281/zenodo.19678607",
+    "version_record_id": 23808860,
+    "version_doi": "10.5281/zenodo.23808860",
+    "license": "CC-BY-4.0",
+    "author_group_linkage": "Overlapping creators with Zenodo 24345251 (HoloLens 2 apartments); physically distinct buildings and LiDAR sensors"
+  },
+  "sites": [
+    {
+      "site_id": "Anoeta",
+      "sensor": "Leica RTC360 TLS (1cm indoor)",
+      "laz_file": "Anoeta_RTC360_in_1cm.laz",
+      "laz_md5": "6d3e41f09ca13aa40ce1e8ccb8a1ffea",
+      "ifc_file": "Anoeta.ifc",
+      "ifc_md5": "aacfb6f4a9e95fee3d7f73762223817d"
+    },
+    {
+      "site_id": "Longyearbyen",
+      "sensor": "CHCNAV RS10 Mobile SLAM (1cm)",
+      "laz_file": "Longyearbyen_RS10_1cm.laz",
+      "laz_md5": "2d329171190837caa1dd2220e8308794",
+      "ifc_file": "Longyearbyen.ifc",
+      "ifc_md5": "14663ea2e7bced75299ed5dd2448f4ca"
+    },
+    {
+      "site_id": "Jolastokieta",
+      "sensor": "Leica RTC360 TLS (1cm)",
+      "laz_file": "Jolastokieta_RTC360_1cm.laz",
+      "laz_md5": "e287776ba2b6a31fa407b234064bd0bb",
+      "ifc_file": "Jolastokieta.ifc",
+      "ifc_md5": "e3d5136f38338323c6781e1e923f6c54"
+    }
+  ],
+  "exclusion_criteria": {
+    "min_25mm_voxels": 5000,
+    "min_visible_complex_groups": 1,
+    "min_observed_samples_per_group": 80,
+    "visibility_radius_m": 0.15,
+    "max_reg_median_mm": 250.0,
+    "max_reg_p95_mm": 500.0
+  },
+  "experiment_1_storage": {
+    "direct_reproduction_methods": ["Standard_GPCC_TMC13", "Hybrid_3DMCAQ_GPCC"],
+    "extended_methods": ["MultiScale_RD_MCAQ_GPCC", "Uniform_Resample_GPCC"],
+    "primary_target_bpp": 1.5,
+    "target_bpps": [1.0, 1.5, 2.0, 3.0],
+    "max_byte_gap_pct": 1.0,
+    "rate_search_uses_bytes_only": true
+  },
+  "experiment_2_point_budget": {
+    "retention_fraction": 0.35,
+    "methods": [
+      "Random_ExactN",
+      "Fast_Uniform_Voxel",
+      "Uniform_Voxel_Bisection",
+      "NormalEntropy_RD",
+      "LightMCAQ_v2",
+      "MultiScale_RD_MCAQ"
+    ],
+    "stochastic_seeds": [0, 1, 2, 3, 4]
+  },
+  "experiment_3_d2_f1": {
+    "normal_method": "open3d_kdtree_pca",
+    "normal_k": 12,
+    "full_cloud_chunked": true,
+    "also_record_strided_6000_proxy": true,
+    "tie_d2_mm": 0.01,
+    "tie_f1_pp": 0.05,
+    "primary_selection_loss_threshold_pp": 2.0,
+    "sensitivity_thresholds_pp": [1.0, 3.0, 5.0]
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "scene": "S180",
+    "method": "Uniform",
+    "n_obs": 3393,
+    "recall_20mm_pct": 23.31
+  },
+  {
+    "scene": "S180",
+    "method": "Entropy_RD",
+    "n_obs": 3393,
+    "recall_20mm_pct": 29.65
+  },
+  {
+    "scene": "S180",
+    "method": "MS_RD",
+    "n_obs": 3393,
+    "recall_20mm_pct": 29.53
+  },
+  {
+    "scene": "S170",
+    "method": "Uniform",
+    "n_obs": 5969,
+    "recall_20mm_pct": 17.22
+  },
+  {
+    "scene": "S170",
+    "method": "Entropy_RD",
+    "n_obs": 5969,
+    "recall_20mm_pct": 15.9
+  },
+  {
+    "scene": "S170",
+    "method": "MS_RD",
+    "n_obs": 5969,
+    "recall_20mm_pct": 17.14
+  }
+]

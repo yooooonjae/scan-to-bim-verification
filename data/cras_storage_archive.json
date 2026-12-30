@@ -1,0 +1,42 @@
+[
+  {
+    "method": "25mm_Baseline",
+    "bytes": "40466580",
+    "bpp": "96.0",
+    "byte_diff_vs_hybrid_pct": "1081.19",
+    "complex_f1_20mm": "18.9",
+    "complex_f1_50mm": "43.0",
+    "planar_f1_20mm": "14.12",
+    "global_d1_mm": "0.0"
+  },
+  {
+    "method": "Uniform_Bin_IsoByte",
+    "bytes": "2815127",
+    "bpp": "6.678",
+    "byte_diff_vs_hybrid_pct": "-17.83",
+    "complex_f1_20mm": "11.16",
+    "complex_f1_50mm": "40.89",
+    "planar_f1_20mm": "7.64",
+    "global_d1_mm": "18.37"
+  },
+  {
+    "method": "Standard_GPCC_TMC13",
+    "bytes": "3427815",
+    "bpp": "8.132",
+    "byte_diff_vs_hybrid_pct": "0.06",
+    "complex_f1_20mm": "18.94",
+    "complex_f1_50mm": "42.98",
+    "planar_f1_20mm": "14.15",
+    "global_d1_mm": "1.39"
+  },
+  {
+    "method": "Hybrid_MCAQ_GPCC",
+    "bytes": "3425927",
+    "bpp": "8.127",
+    "byte_diff_vs_hybrid_pct": "0.0",
+    "complex_f1_20mm": "14.72",
+    "complex_f1_50mm": "41.8",
+    "planar_f1_20mm": "10.03",
+    "global_d1_mm": "20.4"
+  }
+]

@@ -1,0 +1,15 @@
+path,bytes,prior_source_md5,copy_md5,match,source,doi,license
+craslabannotated.zip,4267281425,e5ecedab8f2a1d1f91861a3aec028a72,e5ecedab8f2a1d1f91861a3aec028a72,True,https://zenodo.org/api/records/7948116,10.5281/zenodo.7948116,cc-by-4.0
+craslabbim.ifc,67553572,e20658f0d2d9e13c62363169b7fa3193,e20658f0d2d9e13c62363169b7fa3193,True,https://zenodo.org/api/records/7948116,10.5281/zenodo.7948116,cc-by-4.0
+apartmentC_HL2_labelled.zip,7372870,948f9b0dfa9cc73870a62dcdd183152d,948f9b0dfa9cc73870a62dcdd183152d,True,https://zenodo.org/api/records/24345251,10.5281/zenodo.24345251,cc-by-4.0
+apartmentC_HL2_reference.ifc,415344,5730d02351ebfda8d02db14e3c880880,5730d02351ebfda8d02db14e3c880880,True,https://zenodo.org/api/records/24345251,10.5281/zenodo.24345251,cc-by-4.0
+apartmentD_HL2_labelled.zip,12467077,a2c3059c3bd8443a49c9e031730908f0,a2c3059c3bd8443a49c9e031730908f0,True,https://zenodo.org/api/records/24345251,10.5281/zenodo.24345251,cc-by-4.0
+apartmentD_HL2_reference.ifc,1090520,7c2d8533eaefd7c61f5c338a07c658df,7c2d8533eaefd7c61f5c338a07c658df,True,https://zenodo.org/api/records/24345251,10.5281/zenodo.24345251,cc-by-4.0
+Anoeta.ifc,4207262,aacfb6f4a9e95fee3d7f73762223817d,aacfb6f4a9e95fee3d7f73762223817d,True,https://zenodo.org/api/records/23808860,10.5281/zenodo.23808860,cc-by-4.0
+Anoeta_RTC360_in_1cm.laz,166631098,6d3e41f09ca13aa40ce1e8ccb8a1ffea,6d3e41f09ca13aa40ce1e8ccb8a1ffea,True,https://zenodo.org/api/records/23808860,10.5281/zenodo.23808860,cc-by-4.0
+Jolastokieta.ifc,1149667,e3d5136f38338323c6781e1e923f6c54,e3d5136f38338323c6781e1e923f6c54,True,https://zenodo.org/api/records/23808860,10.5281/zenodo.23808860,cc-by-4.0
+Jolastokieta_RTC360_1cm.laz,417349683,e287776ba2b6a31fa407b234064bd0bb,e287776ba2b6a31fa407b234064bd0bb,True,https://zenodo.org/api/records/23808860,10.5281/zenodo.23808860,cc-by-4.0
+Longyearbyen.ifc,1516258,14663ea2e7bced75299ed5dd2448f4ca,14663ea2e7bced75299ed5dd2448f4ca,True,https://zenodo.org/api/records/23808860,10.5281/zenodo.23808860,cc-by-4.0
+Longyearbyen_RS10_1cm.laz,157019246,2d329171190837caa1dd2220e8308794,2d329171190837caa1dd2220e8308794,True,https://zenodo.org/api/records/23808860,10.5281/zenodo.23808860,cc-by-4.0
+3DSES_cad_model.obj,319730949,d2988ff4137ed948881f7c8102a860e9,d2988ff4137ed948881f7c8102a860e9,True,https://zenodo.org/api/records/13323342,10.5281/zenodo.13323342,cc-by-sa-4.0
+3DSES_test_area.zip,219877586,fc6ef819c5fa3f18ca6a47943a10cd83,fc6ef819c5fa3f18ca6a47943a10cd83,True,https://zenodo.org/api/records/13323342,10.5281/zenodo.13323342,cc-by-sa-4.0

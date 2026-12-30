@@ -1,0 +1,36 @@
+{
+  "site": "Longyearbyen",
+  "raw": 18345026,
+  "n": 5970580,
+  "icp": false,
+  "coarse_yaw": null,
+  "sample_scan": 40000,
+  "sample_ifc": 25000,
+  "median_mm": 222.06359336888033,
+  "p95_mm": 2957.0522860859896,
+  "observed_reverse_p95_mm": 128.70824091822587,
+  "visible_pct": 80.94738089996105,
+  "groups": {
+    "IfcDoor": 10438,
+    "IfcMember": 1467,
+    "IfcRailing": 5417,
+    "IfcSlab": 6325,
+    "IfcStairFlight": 3763,
+    "IfcWall": 9617,
+    "IfcWindow": 10770
+  },
+  "amended_gate": true,
+  "all_voxels_mesh_med_p95_mm": [
+    76.94582268595695,
+    2874.337542057037
+  ],
+  "unmasked_ifc_scan_n": 40000,
+  "unmasked_ifc_scan_med_p95_mm": [
+    52.262362736426276,
+    679.5970200185359
+  ],
+  "extra_icp_mesh_med_p95_mm": [
+    89.83593434095383,
+    2797.635924816131
+  ]
+}

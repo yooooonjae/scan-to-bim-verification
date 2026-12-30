@@ -1,0 +1,45 @@
+{
+  "protocol_name": "CRAS_Lab_Independent_External_TLS_Validation_v1",
+  "frozen_date": "2026-12-29",
+  "frozen_git_commit": "b555661ad5380f4e6632f1f0edaec63f33fda100",
+  "frozen_from_branch": "main",
+  "post_hoc_tuning_allowed": false,
+  "dataset": {
+    "name": "CRAS Lab Indoor Point Cloud + As-Built IFC",
+    "zenodo_record": "https://zenodo.org/records/7948116",
+    "license": "CC-BY-4.0",
+    "expected_ifc_md5": "e20658f0d2d9e13c62363169b7fa3193",
+    "expected_zip_md5": "e5ecedab8f2a1d1f91861a3aec028a72",
+    "require_full_zip_crc_check": true,
+    "prior_access_disclosure": "craslabbim.ifc schema (IFC2X3) and structural element counts were verified in Phase 24A prior to download completion; TLS point cloud was never opened prior to protocol freeze."
+  },
+  "frozen_parameters": {
+    "input_voxel_m": 0.025,
+    "point_budget_keep_frac": 0.35,
+    "multi_scale_cell_sizes_m": [0.20, 0.40, 0.80],
+    "multi_scale_weights": [0.35, 0.40, 0.25],
+    "multi_scale_max_blend": 0.40,
+    "full_5desc_weights": {"Df": 0.15, "Hn": 0.25, "Rough": 0.20, "Edge": 0.15, "Curv": 0.25},
+    "rd_mcaq_voxel_ladder_m": [0.025, 0.040, 0.060, 0.090, 0.140],
+    "lightmcaq_v2_w_min": 0.28,
+    "lightmcaq_v2_gamma": 1.6,
+    "gpcc_binary": "tmc3 release-v23.0-rc2-0-ga3d15c5",
+    "gpcc_header_bytes": 44,
+    "iso_byte_tolerance_pct": 1.0,
+    "wall_merge_max_angle_deg": 10.0,
+    "wall_merge_max_offset_m": 0.28,
+    "wall_merge_min_z_overlap": 0.55,
+    "wall_merge_min_u_overlap_m": 0.35,
+    "slab_unify_z_tol_m": 0.22,
+    "slab_unify_bridge_m": 0.14
+  },
+  "evaluation_mandates": {
+    "independent_gt_only": true,
+    "forbid_c_scores_in_eval_mask": true,
+    "random_and_weighted_seeds": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "iso_quality_cpu_comparison": true,
+    "isolated_subprocess_peak_rss": true,
+    "object_classes_dimensional_and_f1": ["IfcWall", "IfcColumn", "IfcStairFlight", "IfcSlab"],
+    "report_all_negative_results": true
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "selected_on": "ESGT_3DSES_Development_Only (S170, S171, S180)",
+  "cras_lab_used_for_selection": false,
+  "parameters": {
+    "alpha": 0.85,
+    "beta": 0.25,
+    "gamma": 1.6,
+    "w_min": 0.28,
+    "eta": 0.5
+  },
+  "dev_grid_results": [
+    {
+      "alpha": 0.5,
+      "beta": 0.25,
+      "eta": 0.5,
+      "dev_complex_f1_20mm": 19.6,
+      "dev_planar_f1_20mm": 37.7,
+      "balanced_obj": 25.936
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.25,
+      "eta": 0.5,
+      "dev_complex_f1_20mm": 19.27,
+      "dev_planar_f1_20mm": 38.61,
+      "balanced_obj": 26.04
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.1,
+      "eta": 0.5,
+      "dev_complex_f1_20mm": 19.25,
+      "dev_planar_f1_20mm": 38.64,
+      "balanced_obj": 26.034
+    },
+    {
+      "alpha": 0.7,
+      "beta": 0.25,
+      "eta": 1.0,
+      "dev_complex_f1_20mm": 19.43,
+      "dev_planar_f1_20mm": 38.6,
+      "balanced_obj": 26.14
+    },
+    {
+      "alpha": 0.85,
+      "beta": 0.25,
+      "eta": 0.5,
+      "dev_complex_f1_20mm": 18.81,
+      "dev_planar_f1_20mm": 39.82,
+      "balanced_obj": 26.161
+    }
+  ]
+}

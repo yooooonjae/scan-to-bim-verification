@@ -1,0 +1,4 @@
+site,raw_returns,raw_returns_p95_mm,sample_voxels,gt_samp,sample_to_sample_p95,all_voxels,all_centroids_to_triangles_p95_mm,masked_reverse_p95_mm,amended_selected
+Anoeta,42121613,not evaluated,40000,25000,12342.947797396213,13116933,12077.376174926727,137.2407999053621,False
+Longyearbyen,18345026,not evaluated,40000,25000,2957.0522860859896,5970580,2874.337542057037,128.70824091822587,True
+Jolastokieta,68864353,not evaluated,40000,25000,2112.0119980530894,18144064,2086.714744567871,122.18766128691156,False

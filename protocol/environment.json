@@ -1,0 +1,20 @@
+{
+  "cpu": "Apple M1 Pro, arm64, 16 GB",
+  "python": "3.12.16",
+  "packages": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "matplotlib": "3.10.8",
+    "open3d": "0.20.0",
+    "laspy": "2.7.0",
+    "ifcopenshell": "0.8.5",
+    "psutil": "7.2.2",
+    "shapely": "2.2.0"
+  },
+  "codec": {
+    "binary_sha256": "039d76ce7944f89d6a50d65d366aef8aca0c2141f5d0a068dd086295381634d3",
+    "version_banner": "MPEG PCC tmc3 version release-v23.0-rc2-0-ga3d15c5",
+    "header_bytes": 44
+  },
+  "revision": "7a16022a35065a8a5bbf7c56023bb5b3e9a730aa"
+}

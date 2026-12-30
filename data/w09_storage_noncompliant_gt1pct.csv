@@ -1,0 +1,13 @@
+site_id,target_bpp,method,track,bytes,actual_bpp,q_scale,complex_f1_20mm,complex_f1_50mm,planar_f1_20mm,fwd_d1_mm,fwd_d2_mm,fwd_d_par_mm,fwd_par_energy_pct,rev_d2_mm,sym_d2_max_mm,sym_d2_rms_mm,stride6000_1way_d2_mm,byte_gap_vs_std_pct
+Longyearbyen,1.0,Hybrid_3DMCAQ_GPCC,direct_repro_w06,755183,1.012,0.00395,17.34,48.98,16.06,32.286,11.991,29.977,86.21,7.121,11.991,9.861,12.053,5.11
+Longyearbyen,1.0,MultiScale_RD_MCAQ_GPCC,extended,737578,0.988,0.00297,19.98,53.25,24.69,21.042,10.558,18.201,74.82,8.367,10.558,9.526,10.595,2.66
+Longyearbyen,1.0,Uniform_Resample_GPCC,extended,750533,1.006,0.00297,19.75,53.25,25.88,20.392,10.556,17.447,73.2,8.42,10.556,9.548,10.589,4.463
+Longyearbyen,1.5,Hybrid_3DMCAQ_GPCC,direct_repro_w06,1179400,1.58,0.00589,17.57,48.63,16.46,31.426,10.922,29.467,87.92,5.404,10.922,8.617,10.927,13.201
+Longyearbyen,1.5,MultiScale_RD_MCAQ_GPCC,extended,1115796,1.495,0.00395,20.19,53.07,24.54,19.725,9.057,17.523,78.92,6.903,9.057,8.052,9.092,17.882
+Longyearbyen,1.5,Uniform_Resample_GPCC,extended,1134401,1.52,0.00395,20.04,53.09,25.39,19.027,9.071,16.725,77.27,6.909,9.071,8.063,8.945,16.513
+Longyearbyen,2.0,Hybrid_3DMCAQ_GPCC,direct_repro_w06,1482782,1.987,0.00881,17.51,48.62,16.57,31.014,10.378,29.226,88.8,4.436,10.378,7.981,10.321,9.126
+Longyearbyen,2.0,MultiScale_RD_MCAQ_GPCC,extended,1499556,2.009,0.00589,20.66,52.98,25.71,17.971,7.629,16.272,81.98,5.482,7.629,6.643,7.639,10.361
+Longyearbyen,2.0,Uniform_Resample_GPCC,extended,1504490,2.016,0.00589,20.83,53.11,27.04,17.177,7.655,15.376,80.14,5.493,7.655,6.663,7.554,10.724
+Longyearbyen,3.0,Hybrid_3DMCAQ_GPCC,direct_repro_w06,2237645,2.998,0.02048,17.75,48.63,16.39,30.742,10.004,29.068,89.41,3.642,10.004,7.528,9.969,2.689
+Longyearbyen,3.0,MultiScale_RD_MCAQ_GPCC,extended,2239356,3.001,0.01173,20.99,52.98,26.6,16.922,6.53,15.611,85.11,4.567,6.53,5.635,6.521,2.768
+Longyearbyen,3.0,Uniform_Resample_GPCC,extended,2246825,3.011,0.01173,20.83,53.19,27.68,16.069,6.561,14.668,83.33,4.607,6.561,5.669,6.477,3.111

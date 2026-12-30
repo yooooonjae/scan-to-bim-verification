@@ -1,0 +1,21 @@
+id,article,records,scope
+S01,Table 1,data/counts.json|data/sources.csv|data/site_counts.csv,Input counts and source inventory
+S02,Figure 1,protocol/README.md,Study design and populations
+S03,Figures 2 and 3,protocol/cras_external_frozen_protocol.json,Original projections excluded and only shared parameter values available
+S04,Figure 4,data/sensitivity.csv,40 real units and rank associations
+S05,Table 2 and Figures 5 to 7,data/packages.csv|data/independent_region_metrics.csv,Five scenes and two component groups
+S06,Figures 8 and 9,data/multibitrate_independent_gt.csv|data/pairs.csv,18 candidate pairs of which 10 meet the byte rule
+S07,Tables 3 and 4 and Figures 12 to 14,data/development.csv|data/development_classes.json,100 rows over five scenes and four fractions
+S08,Figures 10 and 11,data/roi.json|data/development_classes.json,Recall checks only without projected coordinates
+S09,Table 5 and Figures 15 and 16,data/apt_current.json|data/apt_legacy.json,Reloaded surfaces and wall assignment counts
+S10,Table 6 and Figure 17,data/cras_paired.jsonl|data/cras_archive_comparison.csv,Pre-export pairs and reloaded surfaces
+S11,Table 7,data/cras_scores.jsonl|data/cras_runs.jsonl,Seeds 0 to 4 for scoring and timing
+S12,Table 8 and Figure 18,data/screen_populations.csv|data/gate_Anoeta.json|data/gate_Jolastokieta.json|data/gate_Longyearbyen.json,Forward voxel checks and masked reverse rule
+S13,Section 6.2,data/reverse_audit.json|protocol/README.md,Audit separate from selection
+S14,Table 9 and Figure 19,data/w09_storage_noncompliant_gt1pct.csv|data/w09_posthoc_isobyte_matched_to_std.csv,Nominal failures and post-hoc recalibration
+S15,Table 10,data/long_scores.jsonl,Five and four visible complex classes
+S16,Tables 7 and 10 and Figure 20,data/timing_order.csv|data/long_runs.jsonl|data/long_repeats.jsonl|data/cras_runs.jsonl,All 50 calls and inclusion groups
+S17,A-MCAQ,data/architecture.csv|protocol/amcaq_frozen_params.json|protocol/definitions/architecture.md,Final relevance calculation for sampled cells
+S18,Section 5.2,data/cras_storage_archive.json|data/cras_scores.jsonl,Archived versus re-evaluated laboratory scores
+S19,Appendix A,protocol/source_index.csv|protocol/environment.json|data/ifc_schema.csv,Version and schema records
+S20,Graphical abstract,data/independent_region_metrics.csv|data/development.csv|data/cras_paired.jsonl,Measurements from Tables 2 3 and 6
