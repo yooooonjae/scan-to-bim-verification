@@ -1,0 +1,5 @@
+-r ../isprs/requirements.txt
+matplotlib==3.10.8
+opencv-python-headless==4.13.0.92
+scikit-image==0.26.0
+tqdm==4.67.3

@@ -46,7 +46,10 @@ def build(folder):
     sites=transfer.load()
     count=sum(sites[j]['dmodel100']*sites[j]['derr']>0 for j in transfer.primary)
     f.add_artist(Line2D([.015,.985],[.008,.008],transform=f.transFigure,color=theme.ink,lw=.55))
-    txt(.5,-.039,f'ISPRS   |   Higher observed surface F1 at 100 mm coincided with larger span error in {count} of 5 buildings.',fontsize=10.55,weight='bold')
+    import compare
+    cs=[r for r in compare.changes(compare.records()) if r['volume']=='m1' and r['contrast']=='C-E' and r['site']!='TUB2']
+    n=sum(r['model']>0 and r['error']>0 for r in cs)
+    txt(.5,-.042,f'ISPRS   |   Higher surface F1 and larger span error in {count}/5 buildings with observed recall and {n}/5 in shared cells.',fontsize=10.12,weight='bold')
     for ext in ['pdf','png']:
         f.savefig(folder/('graphical_abstract.'+ext),dpi=560,bbox_inches='tight',pad_inches=.058,**({'metadata':{'CreationDate':None}} if ext=='pdf' else {}))
     plt.close(f)

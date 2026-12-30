@@ -20,7 +20,7 @@ parser.add_argument(
 parser.add_argument(
     "--rows", action="store_true", help="Print the regenerated table rows."
 )
-parser.add_argument("--solve", action="store_true",help="Repeat 92 one-to-one assignments with SciPy.")
+parser.add_argument("--solve", action="store_true",help="Repeat 124 distinct one-to-one assignments with SciPy.")
 args = parser.parse_args()
 import extension
 extension.verify(args.solve)
@@ -28,6 +28,8 @@ import sensitivity
 sensitivity.verify()
 import transfer
 transfer.verify(args.solve, args.tex.read_text() if args.tex else None)
+import compare
+compare.verify(args.solve, args.tex.read_text() if args.tex else None)
 if (root / "SHA256SUMS").exists():
     for line in (root / "SHA256SUMS").read_text().splitlines():
         h, p = line.split("  ", 1)
@@ -255,7 +257,7 @@ if args.tex:
         "LONGROWS",
     ]
     tables = tex.split(r"\begin{table}")[1:]
-    assert len(tables) == 17
+    assert len(tables) == 19
     del tables[9]
     for i, key in enumerate(keys, 2):
         raw = tables[i - 1].split(r"\end{table}")[0]
@@ -263,7 +265,7 @@ if args.tex:
     for k,label in [('PARTROWS','mesh'),('SENSROWS','repeats')]:
         body,=[s.split(r"\end{table}")[0] for s in tables if r"\label{tab:"+label+"}" in s.split(r"\end{table}")[0]]
         assert values[k] in body,(k,"manuscript rows differ")
-    print("Source match: Table 1 counts and numerical data rows in Tables 2-10, A.11-A.13, B.15 and C.17.")
+    print("Source match: Table 1 counts and numerical data rows in Tables 2-10, A.11-A.13, B.15 and C.17-C.19.")
 if args.rows:
     for key, v in values.items():
         if key.endswith("ROWS"):

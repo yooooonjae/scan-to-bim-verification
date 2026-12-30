@@ -268,3 +268,6 @@ if __name__ == "__main__":
     external()
     import transfer_plot
     transfer_plot.build(out)
+
+    import compare_plot
+    compare_plot.build(out)

@@ -20,13 +20,17 @@ python3 verify.py --solve
 python3 verify.py --solve --tex ../jbe_manuscript.tex
 ```
 
-The script checks file digests, numerical records against checks/expected.json, the nine input counts in Table 1, and numerical rows of Tables 2–10, A.11–A.13, B.15 and C.17. Table B.14 compares the two algorithms and B.16 indexes the evidence. Without the article source omit the --tex option. With --solve the script repeats 14 centre assignments and 78 mesh assignments from the recorded cost matrices or sparse overlaps. Object ordering and ties follow SciPy 1.17.0. All standard checks use recorded results. A successful check cannot validate the original scans, establish prospective registration, or rerun reconstruction. The new ISPRS comparison has a separate reproduction path below.
+The script checks file digests, numerical records against checks/expected.json, the nine input counts in Table 1, and numerical rows of Tables 2–10, A.11–A.13, B.15 and C.17–C.19. Table B.14 compares the two algorithms and B.16 indexes the evidence. Without the article source omit the --tex option. With --solve the script repeats 14 centre assignments and 110 distinct mesh assignments from the recorded cost matrices or sparse overlaps. Object ordering and ties follow SciPy 1.17.0. All standard checks use recorded results. A successful check cannot validate the original scans, establish prospective registration, or rerun reconstruction. The new ISPRS comparison has a separate reproduction path below.
 
 [Sensitivity analysis](protocol/sensitivity.md) describes the 42 wall partitions, apartment measurements and repeated surface sampling. Run python3 sensitivity.py to see the three overlap cutoffs. The input to this check is a collection of saved counts, spans, pairings and overlaps. The underlying geometry is not in the archive.
 
 ## New ISPRS analysis
 
-[Study code and instructions](isprs/README.md) cover the six surveys in Table 10, Figure 17 and Table C.17. The replay can run from the original provider files without access to the development repository. The benchmark is for research use only. Redistribution of the survey files is prohibited. We acknowledge ISPRS WG IV/5. The additional 36 mesh assignments are included in the 78 above. The earlier 42 are from the laboratory. TUB1 and TUB2 cover the same building. The [building summaries](data/isprs_buildings.csv) therefore use five units. The follow-up has a local analysis plan and no independent preregistration claim. The preserved mobile screening protocol applies only to SUM4Re.
+[Study code and instructions](isprs/README.md) cover the six surveys in Table 10, Figure 17 and Table C.17. The replay can run from the original provider files without access to the development repository. The benchmark is for research use only. Redistribution of the survey files is prohibited. We acknowledge ISPRS WG IV/5. The additional 36 mesh assignments are included in the original set of 78. The earlier 42 are from the laboratory. TUB1 and TUB2 cover the same building. The [building summaries](data/isprs_buildings.csv) therefore use five units. The follow-up has a local analysis plan and no independent preregistration claim. The preserved mobile screening protocol applies only to SUM4Re.
+
+## Cloud2BIM and shared spatial coverage
+
+[Independent wall reconstruction and common cells](comparison/README.md) documents the follow-up in Figure 18 and Tables C.18–C.19. It adds 32 distinct assignments. Twelve full E/C controls are checked again without counting them twice. The external comparison covers the wall stages and a study adapter. Two slab-based runs produced no storey. Both remain in the records. The reference enters only the evaluation. See [scores](data/comparison_scores.csv), [contrasts](data/comparison_changes.csv) and [building summaries](data/comparison_buildings.csv).
 
 ## Recreate the figures
 
@@ -35,7 +39,7 @@ python3 render.py rendered
 python3 graphic.py rendered
 ```
 
-The output covers Figures 1, 4–6, 9–12, 14–17 and A.18–A.20 plus the graphical abstract. Three derived wall projections are included as inputs. Rendering these source projections from scratch requires the original reference and both exported models. Figures 2, 3, 7 and 8 use original 3DSES projections, and Figure 13 needs apartment plan coordinates. For Figure 13 the archive supports checks of the accepted pairs, counts and excess candidates. Times New Roman was used on macOS. Other available fonts may change spacing.
+The output covers Figures 1, 4–6, 9–12, 14–18 and A.19–A.21 plus the graphical abstract. Three derived wall projections are included as inputs. Rendering these source projections from scratch requires the original reference and both exported models. Figures 2, 3, 7 and 8 use original 3DSES projections, and Figure 13 needs apartment plan coordinates. For Figure 13 the archive supports checks of the accepted pairs, counts and excess candidates. Times New Roman was used on macOS. Other available fonts may change spacing.
 
 ## Scope and data structure
 

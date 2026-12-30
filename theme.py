@@ -4,7 +4,7 @@ import matplotlib as mpl
 import numpy as np
 
 navy,plum,sage,ochre,slate,brick,ink,grid=('#1F4E79','#6A4C7A','#2F6B55','#B8860B','#5A6570','#A63A3A','#1A1A1A','#D0D4D9')
-order=[1,2,3,4,5,8,10,11,12,13,14,15,16,17,21,22,23,18,19,20]
+order=[1,2,3,4,5,8,10,11,12,13,14,15,16,17,21,22,23,24,18,19,20]
 def filename(key):return 'F%02d.pdf'%(order.index(key)+1)
 def style():
     mpl.rcParams.update({
