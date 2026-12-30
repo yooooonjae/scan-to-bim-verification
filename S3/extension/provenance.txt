@@ -1,0 +1,49 @@
+Local UTC times, subject to host clock. These are internal records, not public registration.
+Wed Dec 30 12:41:07 UTC 2026
+d1b8efac11ac5f7c00cc3fad95685d575146701659828523eddc3ffd1c68d58b  extension/PLAN.md
+Wed Dec 30 12:45:54 UTC 2026
+121b40ab9667aa495123bad9c336f0064a4642cf35d3f96014802f49bff62cf1  extension/reseeding.py
+Wed Dec 30 12:49:52 UTC 2026
+eae6ff927e371a0b9106fcced4ddb81ccce51837de56edd404fcaacf0b3a71b4  extension/control.py
+
+Software
+Python 3.12.16, IfcOpenShell 0.8.5, Shapely 2.2.0, NumPy 2.3.5, SciPy 1.17.0, Open3D 0.20.0, Matplotlib 3.10.8, scikit-learn 1.8.0. Torch and checkpoint digests are in RS.json and RC.json.
+S1 revision 586ab008e369d851543e1d11596038f218c65442. The following identifiers refer to the development history and are not public checkout targets.
+Original analysis 7a16022. Count correction 65701cd. E module 557f029. Opening-aware changes 747c5ed. Historical Fast-Uniform rule 1faed6b. CRAS protocol named b555661 and the earliest local combined record was 04f2f06.
+
+SHA-256 of executed S1 wall code
+2492254e23bc95f4d3a89a72b13ee9bff855eea80b55ca8d5dfa1affc35aba4f  work/code/merger_557f029.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  work/code/spatial_ai/__init__.py
+61b1d55326e9e35fa2cdf028a2b547273d8b68bc701f0784eb569d4990a0764c  work/code/spatial_ai/phase11c_concave_bim.py
+edafe411cd7f49ff26a5ec63158ebc349c0924f9cc3a3071735d41feda864766  work/code/spatial_ai/phase13_nonplanar_lidar_bim.py
+569552fc276f39139bb5e9aab9b3843fa8dacc12c529394f6a6e210498129afc  work/code/spatial_ai/phase18_real_building_gt_cad_eval.py
+8cdb4e32cad47448d645338fc9ce91513773533d02cb4ab23f1a4b190e45028f  work/code/spatial_ai/phase19_exact_geometry_and_coord_audit.py
+30a32954658667820674d4262b8e733c9b721a51f265de80f1ca4394e4d026b1  work/code/spatial_ai/phase20_external_buildings_and_instance_eval.py
+16d679576a0cb112547e2fa3c3c79e637b3f776ce14cd7801eb34d21ed683ff9  work/code/spatial_ai/phase23_hybrid_ifc_validation.py
+0e232920e65b1d87aef7089d49a3047f8e01ce955dc7f169b6f6076b2fb7437e  work/code/spatial_ai/phase24_bim_object_merger.py
+7e4b60c3602c3ac0a694f746766b9d2186271838184f16bfcdca1905e8a00954  work/code/spatial_ai/phase26_independent_gt_eval.py
+945d140108b886c1ccde4b0929f100b9b694a6a015921a9475a82e8b7fb99421  work/code/spatial_ai/phase38_cras_lab_external_eval.py
+2fdead74b4c333506fa9864028a51ca564d5e8f34b420637d3f550b2c7a18891  work/code/spatial_ai/phase9_bim.py
+
+Density input checks against the official code
+RS TUB1 1 density checks passed
+RS TUB2 2 density checks passed
+RS Fire-Brigade 3 density checks passed
+RS UVigo 1 density checks passed
+RS UoM 2 density checks passed
+RS GM 2 density checks passed
+RC TUB1 1 density checks passed
+RC TUB2 2 density checks passed
+RC Fire-Brigade 3 density checks passed
+RC UVigo 1 density checks passed
+RC UoM 2 density checks passed
+RC GM 2 density checks passed
+
+Direct audits, with counts of exported walls and ineligible reference walls
+CRAS 84 0
+TUB1 97 0
+TUB2 174 1
+Fire-Brigade 180 12
+UVigo 218 0
+UoM 127 0
+GM 261 1

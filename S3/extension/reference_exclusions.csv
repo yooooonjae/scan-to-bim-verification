@@ -1,0 +1,15 @@
+site,index,status,items,types,openings
+TUB2,34,multiple_shells,1,IfcExtrudedAreaSolid,3
+Fire-Brigade,0,boundary_or_nonmanifold,56,IfcExtrudedAreaSolid,0
+Fire-Brigade,1,boundary_or_nonmanifold,30,IfcExtrudedAreaSolid,0
+Fire-Brigade,2,boundary_or_nonmanifold,16,IfcExtrudedAreaSolid,0
+Fire-Brigade,3,boundary_or_nonmanifold,16,IfcExtrudedAreaSolid,0
+Fire-Brigade,4,boundary_or_nonmanifold,23,IfcExtrudedAreaSolid,0
+Fire-Brigade,5,boundary_or_nonmanifold,51,IfcExtrudedAreaSolid,0
+Fire-Brigade,6,boundary_or_nonmanifold,30,IfcExtrudedAreaSolid,0
+Fire-Brigade,7,boundary_or_nonmanifold,51,IfcExtrudedAreaSolid,0
+Fire-Brigade,8,boundary_or_nonmanifold,30,IfcExtrudedAreaSolid,0
+Fire-Brigade,9,boundary_or_nonmanifold,37,IfcExtrudedAreaSolid,0
+Fire-Brigade,10,boundary_or_nonmanifold,30,IfcExtrudedAreaSolid,0
+Fire-Brigade,11,boundary_or_nonmanifold,16,IfcExtrudedAreaSolid,0
+GM,14,multiple_shells,2,IfcFacetedBrep,0

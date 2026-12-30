@@ -1,0 +1,39 @@
+S1_id,original_location,revised_location,records,scope
+S01,Table 1,Article Table 1 p. 3 | Supplement S2 Table S1 p. 1,data/counts.json|data/sources.csv|data/site_counts.csv,Input counts and source inventory
+S02,Figure 1,Article Fig. 1 p. 2,data/plate_reference.png|data/plate_legacy.png|data/plate_current.png|data/wall_mesh.jsonl|data/wall_reference.json|protocol/project.py,"Recorded CRAS projections, 25% matches and oriented spans. Exported models excluded."
+S03,Figures 2 and 3,Supplement S2 Fig. S1 p. 3 | Supplement S2 Fig. S2 p. 4,data/sources.csv|protocol/extension.md,3DSES input identifiers only. Original descriptors and projection coordinates excluded.
+S04,Figure 4,Supplement S2 Fig. S3 p. 5,data/sensitivity.csv,40 real units and rank associations
+S05,Table 2 and Figure 5,Supplement S2 Table S2 p. 5 | Supplement S2 Fig. S4 p. 6,data/packages.csv|data/independent_region_metrics.csv|data/storage_scales.csv,Five scenes and two component groups
+S06,Figure 6,Supplement S2 Fig. S5 p. 7,data/multibitrate_independent_gt.csv|data/pairs.csv,18 candidate pairs of which 10 meet the byte rule
+S07,Tables 3 and 4 and Figures 9–11,Supplement S2 Table S3 p. 7 | Supplement S2 Table S4 p. 9 | Supplement S2 Fig. S8 p. 9 | Supplement S2 Fig. S9 p. 9 | Supplement S2 Fig. S10 p. 10,data/development.csv|data/development_classes.json,100 rows over five scenes and four fractions
+S08,Figures 7 and 8,Supplement S2 Fig. S6 p. 8 | Supplement S2 Fig. S7 p. 8,data/roi.json|data/development_classes.json,Recall checks only without projected coordinates
+S09,Table 5 and Figures 12–13,Article Table 10 p. 15 | Article Fig. 8 p. 16 | Article Fig. 9 p. 16,data/apt_current.json|data/apt_legacy.json|data/apartment_spans.csv,"Paired apartment exports, per-room baseline and oriented span totals"
+S10,Table 6 and Figure 14,Article Table 2 p. 7 | Article Fig. 2 p. 8,data/cras_paired.jsonl|data/cras_archive_comparison.csv|data/wall_mesh.jsonl|data/centres.jsonl,Pre-export pairs and reloaded surfaces
+S11,Table 9,Supplement S2 Table S5 p. 10,data/cras_scores.jsonl|data/cras_runs.jsonl,Seeds 0 to 4 for scoring and timing
+S12,Table A.11 and Figure A.19,Supplement S2 Table S7 p. 13 | Supplement S2 Fig. S12 p. 13,data/screen_populations.csv|data/gate_Anoeta.json|data/gate_Jolastokieta.json|data/gate_Longyearbyen.json,Forward voxel checks and masked reverse rule
+S13,Appendix A.2,S2-2.2,data/reverse_audit.json|protocol/README.md,Audit separate from selection
+S14,Table A.12 and Figure A.20,Supplement S2 Table S8 p. 14 | Supplement S2 Fig. S13 p. 14,data/w09_storage_noncompliant_gt1pct.csv|data/w09_posthoc_isobyte_matched_to_std.csv,Nominal failures and post-hoc recalibration
+S15,Table A.13,Supplement S2 Table S9 p. 15,data/long_scores.jsonl,Five and four visible complex classes
+S16,Tables 9 and A.13 and Figure A.21,Supplement S2 Table S5 p. 10 | Supplement S2 Table S9 p. 15 | Supplement S2 Fig. S14 p. 15,data/timing_order.csv|data/long_runs.jsonl|data/long_repeats.jsonl|data/cras_runs.jsonl,All 50 calls and inclusion groups
+S17,A-MCAQ,S2-1.5,data/architecture.csv|protocol/amcaq_frozen_params.json|protocol/definitions/architecture.md,Final relevance calculation for sampled cells
+S18,Section 5.2,S2-1.7,data/cras_storage_archive.json|data/cras_scores.jsonl,Archived versus re-evaluated laboratory scores
+S19,Appendix B,Article-Appendix-A,protocol/source_index.csv|protocol/environment.json|data/ifc_schema.csv,Version and schema records
+S20,Graphical abstract,Graphical-abstract,data/cras_paired.jsonl|data/wall_mesh.jsonl|data/wall_reference.json|data/isprs_summary.csv|data/comparison.json|graphic.py,CRAS Lab projections and measurements from Tables 6 and 7 plus new survey counts.
+S21,Table 7 and Figures 14–15,Article Table 3 p. 8 | Article Fig. 2 p. 8 | Article Fig. 3 p. 9,data/wall_reference.json|data/wall_mesh.jsonl|data/centres.jsonl|data/ifc_schema.csv|data/span_partition.csv,"Wall geometry, threshold checks and case selection from paired exports"
+S22,Table 8 and Figure 16,Supplement S2 Table S6 p. 11 | Supplement S2 Fig. S11 p. 12,data/bridge_cloud.jsonl|data/bridge_ifc.jsonl|data/wall_mesh.jsonl|data/centres.jsonl|data/span_partition.csv,"Two reduced point sets and four downstream models, common full-input grid"
+S23,Table B.14,Article Table A.11 p. 20,protocol/definitions/walls_current.md|protocol/definitions/walls_earlier.md,"Compatibility checks, grouping and geometry"
+S24,Table B.15 and Figure 14a,Article Table A.12 p. 20 | Article Fig. 2 p. 8,data/surface_panel.csv|data/surface_resampling.csv|protocol/fixed_inputs.json|protocol/fixed_checks.py|protocol/all_fixed.py|sensitivity.py,"Seven pairs, two distances and 30 surface seeds plus a seed-42 control"
+S25,Table 7b and graphical abstract,Article Table 3 p. 8 | Graphical-abstract,data/span_partition.csv|data/wall_mesh.jsonl|sensitivity.py,Span sums by assignment and eligibility at 25% overlap on the full input
+S26,Table 10 and Figure 17,Article Table 5 p. 11 | Article Fig. 5 p. 11,data/isprs_records.json|data/isprs_surface.csv|data/isprs_summary.csv|data/isprs_buildings.csv|transfer.py|transfer_plot.py,Paired fixed-frame comparisons and resampling on six surveys of five buildings
+S27,Appendix C and Table C.17,Article Table B.14 p. 22,data/isprs_files.csv|isprs/README.md|isprs/external/PLAN.md|isprs/replay.py|data/isprs_records.json|data/isprs_summary.csv,Provider file hashes and diagnostics for observed coverage and wall matching
+S28,Figure 18 and Table C.18,Article Fig. 7 p. 12 | Article Table B.15 p. 23,data/comparison.json|data/comparison_changes.csv|data/comparison_buildings.csv|comparison/PLAN.md|compare.py|compare_plot.py,Unrestricted full and jointly occupied cells with matched grid sensitivity
+S29,Table C.19,Article Table B.16 p. 24,data/comparison.json|data/comparison_scores.csv|comparison/README.md|comparison/baseline.py|comparison/measure.py,Cloud2BIM wall stages and E/C on both extents including missing storeys
+S3,New,Article Fig. 4 p. 9,switches.csv|interactions.csv|CRAS_factors.csv|TUB1_factors.csv,Five factors on two fixed inputs
+S3,New,Article Table 4 p. 10,totals.csv|balance.csv|object_measures.csv|edge_checks.csv|native.csv,Full-input wall diagnostics
+S3,New,Article Table 6 p. 13,patch.csv|evaluate_patch.py|patch.py,Full and 1 m volumes
+S3,New,Article Table A.13 p. 21,crosswalk.csv,Map of the archived S1 records
+S3/extension,New,Article Fig. 6 p. 12,uvigo.py|uvigo_grid.csv,Plan distribution of predicted span without a match
+S3/extension,New,Article Table 7 p. 13,RS.json|RC.json|*_transfer.csv|*_transfer.json|transfer.py|wall_scores.py,RoomFormer transfers
+S3/extension,New,Article Table 8 p. 14,*_s?.csv|*_repeats*.csv|reseeding.py|repeat_scores.py,Plane fits and assignment draws
+S3/extension,New,Article Table 9 p. 15,*_audit.csv|*_geometry.json|*_repair.csv|repair.py|trace.py,Final tessellation and volumes
+S3/extension,New,Article controlled duplication,*_control.csv|*_control.json|flagged.csv|control.py,Deliberate reference-wall copies

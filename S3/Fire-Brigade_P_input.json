@@ -1,0 +1,10 @@
+{
+  "site": "Fire-Brigade",
+  "vox_sha": "cd1e821fe8dbc077c2bfd3b2b54362b9d7458a3c3a5effccb4975e819f0af807",
+  "patches": 336,
+  "orientation_removed": 104,
+  "size_removed": 89,
+  "kept": 143,
+  "issues": 0,
+  "ifc_sha": "e0296ab90c3c830b79d36670e61feb13fd7efc2f407678e3b9024e5ae3a1201c"
+}

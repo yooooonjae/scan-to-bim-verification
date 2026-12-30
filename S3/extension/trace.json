@@ -1,0 +1,23 @@
+{
+  "wall": "tile_3_6_IfcWall_5",
+  "candidate": "a603962c316fc91f79048a76b473b00fce6f3ae5454cd88fc411fb842f616a43",
+  "tile": "17625dc425f997b798709a81d6aca23a007278e1beed6c028510f22b990e5c84",
+  "before": {
+    "points": 645039,
+    "profile_n": 90,
+    "area": 15.248799999999996,
+    "valid": true,
+    "buffer_area": 15.248799999999996,
+    "parts": 1,
+    "largest": 15.248799999999996
+  },
+  "after": {
+    "points": 645039,
+    "profile_n": 90,
+    "area": 14.885280642963533,
+    "valid": false,
+    "buffer_area": 1.0083080204115191e-17,
+    "parts": 1,
+    "largest": 1.0083080204115191e-17
+  }
+}

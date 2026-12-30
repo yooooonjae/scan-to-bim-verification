@@ -1,0 +1,10 @@
+{
+  "site": "TUB1",
+  "vox_sha": "b25658e96300bf85e908e4c8729cfb83ff9cb6512e086b2763ee0833f21dd38d",
+  "patches": 117,
+  "orientation_removed": 9,
+  "size_removed": 23,
+  "kept": 85,
+  "issues": 0,
+  "ifc_sha": "cef1ca1da3f5e669f73abef6a5736b61ffc9e7bf8399376ef281f62443a79f78"
+}

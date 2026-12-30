@@ -1,0 +1,10 @@
+{
+  "site": "GM",
+  "vox_sha": "fc77f7d5030cb9a48531acd16986068d1cd0b1cd05a50a30d0225e3faaa8c4ff",
+  "patches": 430,
+  "orientation_removed": 119,
+  "size_removed": 64,
+  "kept": 247,
+  "issues": 0,
+  "ifc_sha": "dc51836a5d81f2657cb7642a56fa836b19c983c302a3434d9f4a654605a9709a"
+}

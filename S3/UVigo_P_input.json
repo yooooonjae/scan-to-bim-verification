@@ -1,0 +1,10 @@
+{
+  "site": "UVigo",
+  "vox_sha": "9c261e9692ea4cec6900a953bd949b534509f67ed81403fd4ca2edcbdb72b89f",
+  "patches": 114,
+  "orientation_removed": 11,
+  "size_removed": 15,
+  "kept": 88,
+  "issues": 0,
+  "ifc_sha": "046f08137482d083c61b854c462f6cb98cac3ec7596fb92377599bb9ed702791"
+}

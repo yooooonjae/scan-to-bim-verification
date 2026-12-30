@@ -1,0 +1,10 @@
+{
+  "site": "UoM",
+  "vox_sha": "2ef620af70a47b0fdbf6ed593331c1887aeb63997680ad7dd82034c903dedc4d",
+  "patches": 152,
+  "orientation_removed": 52,
+  "size_removed": 30,
+  "kept": 70,
+  "issues": 0,
+  "ifc_sha": "f2d3e1daea47be6f15423d1b003617d378c54d11930a99a5df73d7d8f962597b"
+}

@@ -1,0 +1,9 @@
+# Follow-up analyses of wall verification
+These are exploratory analyses after inspection of the E/C and N/B results. No claim of independent registration. They do not change the submitted protocol or existing records.
+
+1. Make verification of exported wall objects the question throughout the article. Separate the laboratory sampler experiment from the other surveys and the storage experiments. Preserve adverse outcomes.
+2. Use the full original 25 mm laboratory and TUB1 inputs only, seed 42. Cache independent pre-merge candidates once per survey. Test five binary merger operations where implementation permits, checking both endpoint geometries against stored exports. Primary metric is absolute relative error of summed oriented spans. Secondary diagnostics are number of walls, TP and unmatched count at 25% overlap and 150 mm. Report all conditions including zeros, interactions and inconsistent directions. Do not extrapolate to other buildings or imply independent replication.
+3. Replace development chronology with geometric definitions. Keep reproduction details, failed screens, audit populations and exploratory timing in appendices or supplements.
+4. Seek an independently implemented publicly runnable wall reconstruction comparator on the same six survey inputs. Use one representative per building and retain TUB2 as a stress case. Document data dependencies and failures. No performance-based selection, tuning on reference, substitution of unverified metrics or claim of superiority from unavailable systems.
+5. Decompose signed length errors and examine projected wall areas and solid volumes only with explicit geometry and validity rules. No field quantities, costing or assumptions that fragments are duplicates. Report failed geometry.
+6. Preserve actual AI roles. Do not certify author oversight. Check package integrity, typesetting, graphic and numerical agreement and evidence availability. Do not change the archived release or submission.

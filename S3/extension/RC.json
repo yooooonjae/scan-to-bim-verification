@@ -1,0 +1,170 @@
+{
+  "model": "RC",
+  "training": "scenecad",
+  "checkpoint_sha": "b0604af4e3e37bf5530484c7e6cc57a5568118eb2247d7842f1aa833ff43d13e",
+  "code": "e88a7e3a81e384e15ea5bdc02d893267a2b6cac1",
+  "torch": "2.8.0",
+  "vision": "0.23.0",
+  "state_tensors": 612,
+  "outputs": [
+    {
+      "site": "TUB1",
+      "model": "RC",
+      "vox_sha": "b25658e96300bf85e908e4c8729cfb83ff9cb6512e086b2763ee0833f21dd38d",
+      "bands": [
+        {
+          "points": 3129520,
+          "pixels_sha": "280b013da7fc19b4694f73e73544cab0b50f3ddad4f1cf78b2741a35f97ec888",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        }
+      ],
+      "n": 4,
+      "issues": 0,
+      "reload": "4ff26ddc6ab447e3637976025687b15101604993be28e9c9e6b3c5d40f352759"
+    },
+    {
+      "site": "TUB2",
+      "model": "RC",
+      "vox_sha": "e1e2f9d2ffce1ab4da56b0fe2c02fafede3907ae38a49d85cd4ebd0af27ac360",
+      "bands": [
+        {
+          "points": 3699595,
+          "pixels_sha": "2cdbd2e2bc6e338b88f265d8a4e1a6ab6b18ba22cc8bf9099d726580f3c77783",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        },
+        {
+          "points": 2072478,
+          "pixels_sha": "c4e094232f021ef428608e40cf5d68aea2900170a342bdfb6d455f8674139e6f",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        }
+      ],
+      "n": 8,
+      "issues": 0,
+      "reload": "a2000da68c98bc3e5416c213ebb44a375a1e2e81613b40143a123dfa817f7c45"
+    },
+    {
+      "site": "Fire-Brigade",
+      "model": "RC",
+      "vox_sha": "cd1e821fe8dbc077c2bfd3b2b54362b9d7458a3c3a5effccb4975e819f0af807",
+      "bands": [
+        {
+          "points": 419503,
+          "pixels_sha": "096199c9f6dc507d6e8b26c4b01acb7a7cb6d5885bf6c735e924be0f45c4e242",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        },
+        {
+          "points": 651501,
+          "pixels_sha": "0ff6ecd94a9580a004493510e2f8fc36888f1571c308c12ec2f17ac65abb079a",
+          "rooms": 0,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 0
+        },
+        {
+          "points": 3010296,
+          "pixels_sha": "6f8def1871ebae22674c422416e6d70494b6e12cce5a2067c45e5139cb09e9d2",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        }
+      ],
+      "n": 8,
+      "issues": 0,
+      "reload": "ac79aa3dd9bc26811195c0a8781b6d2d4d59c26b28376de00ada7284a3ea6824"
+    },
+    {
+      "site": "UVigo",
+      "model": "RC",
+      "vox_sha": "9c261e9692ea4cec6900a953bd949b534509f67ed81403fd4ca2edcbdb72b89f",
+      "bands": [
+        {
+          "points": 3704777,
+          "pixels_sha": "f91452472039ffd82e10305663c9b6d6214328b56edb1f07f0413f9e142d4452",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        }
+      ],
+      "n": 4,
+      "issues": 0,
+      "reload": "88d21ed39e4ac6d818c1f7eb94ec6e5acd6c51ecb148fdb662be4ea02a70e11f"
+    },
+    {
+      "site": "UoM",
+      "model": "RC",
+      "vox_sha": "2ef620af70a47b0fdbf6ed593331c1887aeb63997680ad7dd82034c903dedc4d",
+      "bands": [
+        {
+          "points": 914440,
+          "pixels_sha": "a6b0dea314dde0f1303f98037dd8e005587db40a0daae34b00082ba38b9d766f",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        },
+        {
+          "points": 2216633,
+          "pixels_sha": "0e2111329102ca5828c6fa58415457711f85f3a24551c076f3e5aabd342b1558",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        }
+      ],
+      "n": 8,
+      "issues": 0,
+      "reload": "e84b848fcb8e7eb695df2155e9adb02e830613c06ad48f24b251e4ed653e6cb7"
+    },
+    {
+      "site": "GM",
+      "model": "RC",
+      "vox_sha": "fc77f7d5030cb9a48531acd16986068d1cd0b1cd05a50a30d0225e3faaa8c4ff",
+      "bands": [
+        {
+          "points": 6622580,
+          "pixels_sha": "a1f90a65224c6655749c9420d48728eac4e2ba815c4b4451b18a2cdd5b451e45",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 4
+        },
+        {
+          "points": 1696089,
+          "pixels_sha": "67efad1edc446b9573f632cd4656841b74d0841ea1c063e40a30eb2113eec0f1",
+          "rooms": 1,
+          "invalid": 0,
+          "zero": 0,
+          "duplicates": 0,
+          "walls": 6
+        }
+      ],
+      "n": 10,
+      "issues": 0,
+      "reload": "0e9cc9555b575ad7bf86a9cb7a74d427185749dc2462f501699bdc54cd81c3e8"
+    }
+  ]
+}

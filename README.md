@@ -1,3 +1,32 @@
+# Wall verification in Scan-to-BIM
+
+**When surface agreement masks wall reconstruction errors in Scan-to-BIM**
+
+Use tag [wall-verification-v2.0](https://github.com/yooooonjae/scan-to-bim-verification/tree/wall-verification-v2.0) to pin the S1 numerical records and all public S3 scripts and measurements together. Earlier file paths remain usable. The [S1 snapshot](https://github.com/yooooonjae/scan-to-bim-verification/tree/586ab008e369d851543e1d11596038f218c65442) retains its original index and manifest. Its 142 other files are byte-identical at the top level of this release.
+
+## Check the results
+
+Use Python 3.12, NumPy and SciPy. From the repository root run both commands without optimization.
+
+    python3 -B verify.py --solve
+    python3 -B S3/verify_new.py .
+
+The checks above use recorded values. They do not require downloads, train a model or rebuild geometry. For a full replay see [S3](S3/README.md) and [the additional verification procedures](S3/extension/README.md). Use a fresh working copy and obtain the provider files separately. See the [claim index](S3/crosswalk.csv) for current locations.
+
+| Revised result | Start here |
+| --- | --- |
+| Survey inputs, original CRAS and ISPRS cases | [Survey comparisons](data/isprs_summary.csv), [S1 index](claims.csv) |
+| Elevation and original shell failures | [Totals](S3/totals.csv), [native edges](S3/native.csv) |
+| Independent plane detector | [Full and common extents](S3/patch.csv) |
+| Floorplan transfers | [Structured3D](S3/extension/RS.json), [SceneCAD](S3/extension/RC.json) |
+| Reconstruction and matching seeds | [Factorial design](S3/factorial.py), [new draws](S3/extension/reseeding.py) |
+| Solid repair and volume | [Profile repair](S3/extension/repair.py), [signed-volume check](S3/extension/signed_check.csv), [reference exclusions](S3/extension/reference_exclusions.csv) |
+| Controlled copies and spatial evidence | [Duplication control](S3/extension/control.py), [UVigo plot](S3/extension/uvigo.py) |
+
+The two supplementary text sources supplied with the journal package are omitted from this public archive. All S3 numerical files and scripts match the supplement. This release contains no manuscript, cover letter, source surveys, IFC files, trained weights or private development history. It makes no claim of journal approval. The following S1 guide uses the historical numbering.
+
+---
+
 # Scan-to-BIM verification records
 
 **Supplementary material S1** for *When surface agreement masks wall reconstruction errors in Scan-to-BIM: From point cloud reduction to IFC verification*.
