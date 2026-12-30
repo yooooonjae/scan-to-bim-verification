@@ -1,0 +1,5 @@
+Supplementary scope check after seeing the vertical extents of the Fire Brigade data and the first three exports. For every survey count voxel centroids outside the combined IfcWall elevation interval, expanded by the same 150 mm distance on both ends. Count predicted walls entirely outside that interval and sum their spans. Use neither a crop nor new fits. Keep all these observations in all scores. Also recompute spans, assignment partitions and schema status from the stored files as an independent arithmetic check.
+2026-12-30T10:35:41Z
+
+After inspecting the UVigo input bounds and summary, extend this conservative test to all three axes for every site. Use a single axis-aligned box around all reference IfcWall vertices with 0.15 m added on each side. Flag objects only if an entire predicted bounding box is disjoint on some axis. Overlap of boxes does not establish relevance or registration. Retain original scores and avoid attributing excess span to a single cause.
+2026-12-30T10:37:54Z

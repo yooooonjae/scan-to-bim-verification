@@ -1,0 +1,6 @@
+# Format clarification
+
+The TUB cases used prepare_v1.py. After both cases had run, inspection of the ZIP central directories showed that selecting the largest member would read an unregistered single station for case 3. The supplied combined cloud is CaseStudy3/pointcloud_cs3.txt. The case 6 cloud is a LAS binary. Neither case had been reconstructed. The updated reader uses the combined text file for case 3, LAS scaled coordinates for case 6, and the same largest-text rule for 1, 2, 4 and 5. No change to reconstruction, comparisons or site membership.
+
+For case 3 the native scan member was read in full, directly from the local prefix of the provider ZIP. Its uncompressed size and CRC were verified against the local entry header and a separately fetched central directory. The unregistered station files are unnecessary and the full ZIP was not acquired. The manifest hashes the original uncompressed text member. Use that member when replaying. For case 6 the LAS coordinates are streamed as 17 significant digits in a temporary XYZ member, preserving double precision on re-reading. The voxelizer and all settings are common across cases. The old driver manifest refers to the original prepare.py (now preserved as prepare_v1.py).
+2026-12-30T10:33:44Z

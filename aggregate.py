@@ -292,6 +292,8 @@ def calc():
             ]
         )
     )
+    import sensitivity
+    aptstats = sensitivity.apartments()
     aptrows = []
     for s in scene[3:]:
         for v in ["Input", "Legacy", "Current"]:
@@ -308,26 +310,14 @@ def calc():
                     fmt(x["f1_pct"]),
                     fmt(x["obs_f1_50mm"]),
                     fmt(x["obs_f1_100mm"]),
+                    *[fmt(first(aptstats,building=s,variant=v)[k]) for k in ("span","error")],
                 ]
             )
     add(APTROWS=table(aptrows))
-    rc = []
-    for m in cr_methods:
-        a, b = cr(m, "legacy"), cr(m)
-        rc.append(
-            [
-                display[m],
-                a["wall_pred"],
-                b["wall_pred"],
-                b["wall_tp"],
-                fmt(a["wall_f1_pct"]),
-                fmt(b["wall_f1_pct"]),
-                fmt(a["total_wall_len_err_pct"]),
-                fmt(b["total_wall_len_err_pct"]),
-                fmt(b["obs_f1_100mm"]),
-            ]
-        )
-    add(CRASROWS=table(rc))
+    import extension
+    add(**extension.tables())
+    add(**sensitivity.tables())
+
     add(
         CPUROWS=table(
             [

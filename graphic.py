@@ -1,76 +1,53 @@
-"""Graphical abstract from the same stored observations as Tables 2, 3 and 6."""
-
-from render import plt, Line2D, ink, blue, rust, grey, Path, sys
+"""Graphical abstract from the two full-input IFC projections and Tables 6 and 7."""
+from pathlib import Path
+import sys
+import matplotlib as mpl
+mpl.use('Agg')
+import matplotlib.pyplot as plt
+from matplotlib.lines import Line2D
+from matplotlib.patches import Patch
+import numpy as np
+import theme
 import aggregate as a
-
+import extension as ex
+import sensitivity
 
 def build(folder):
-    folder.mkdir(parents=True, exist_ok=True)
-    f = plt.figure(figsize=(7.1, 3.03))
-
-    def text(x, y, s, size=10, **kw):
-        f.text(x, y, s, va="center", fontsize=size, **kw)
-
-    def rule(x, z, y, w=0.6):
-        f.add_artist(Line2D([x, z], [y, y], transform=f.transFigure, lw=w, color=ink))
-
-    text(0.015, 0.931, "Scan reduction and wall reconstruction", 14.3, weight="bold")
-    rule(0.016, 0.984, 0.853, 0.88)
-    text(0.016, 0.781, "Five development scenes", 11.3, weight="bold")
-    text(0.596, 0.781, "CRAS Lab", 11.3, weight="bold")
-    text(0.016, 0.691, "Complex-component F1 at 20 mm (%)", 10)
-    text(0.596, 0.691, "Same input, two wall mergers", 10)
-    ax = f.add_axes([0.196, 0.17, 0.315, 0.46])
-    for y, label, num, color, mark in [
-        (3.65, "Direct G-PCC", a.means(a.standard, a.comp, 20), blue, "o"),
-        (2.82, "Hybrid G-PCC", a.means(a.hybrid, a.comp, 20), blue, "o"),
-        (1.4, "RD-MCAQ", a.point(a.rd), rust, "s"),
-        (0.57, "Bisection", a.point(a.u), rust, "s"),
-    ]:
-        ax.hlines(y, 0, num, lw=1.3, color=color)
-        ax.plot(num, y, marker=mark, ms=5, color=color)
-        ax.text(num + 1.25, y, f"{num:.2f}", va="center", size=9.7)
-        ax.text(-1.6, y, label, va="center", ha="right", size=9.7)
-    ax.set(xlim=(0, 36), ylim=(0, 4.35), yticks=[], xticks=[0, 10, 20, 30])
-    ax.tick_params(axis="x", labelsize=9.2)
-    ax.grid(axis="x", lw=0.38)
-    ax.spines["left"].set_visible(False)
-    earlier = a.cr("Original", "legacy")
-    current = a.cr("Original")
-    for x, s in [(0.837, "Earlier"), (0.968, "Current")]:
-        text(x, 0.567, s, 9.8, weight="bold", ha="right")
-    rule(0.594, 0.982, 0.515, 0.52)
-    for y, label, k in [
-        (0.436, "Walls", "wall_pred"),
-        (0.329, "Wall F1 (%)", "wall_f1_pct"),
-        (0.222, "Surface F1 (%)", "obs_f1_100mm"),
-    ]:
-        text(0.595, y, label, 9.6)
-        for x, r in [(0.837, earlier), (0.968, current)]:
-            text(
-                x, y, str(r[k]) if k == "wall_pred" else f"{r[k]:.2f}", 9.9, ha="right"
-            )
-    rule(0.594, 0.982, 0.159, 0.5)
-    for x, lab, c, m in [
-        (0.024, "Matched size", blue, "o"),
-        (0.277, "35% retention", rust, "s"),
-    ]:
-        f.add_artist(
-            Line2D([x], [0.04], transform=f.transFigure, color=c, marker=m, ms=4.7)
-        )
-        text(x + 0.015, 0.04, lab, 9.3)
-    text(0.594, 0.073, "61 reference walls", 9.2)
-    text(0.594, 0.023, "Surface tolerance of 100 mm", 9.2)
-    for ext in ["pdf", "png"]:
-        f.savefig(
-            folder / ("graphical_abstract." + ext),
-            bbox_inches="tight",
-            pad_inches=0.085,
-            dpi=480,
-            **({"metadata": {"CreationDate": None}} if ext == "pdf" else {}),
-        )
+    theme.style()
+    folder.mkdir(exist_ok=True,parents=True)
+    f=plt.figure(figsize=(8.0,3.45))
+    def txt(x,y,s,**kw):
+        kw.setdefault('ha','center')
+        return f.text(x,y,s,va='center',**kw)
+    txt(.5,.943,'How well does surface agreement reflect wall reconstruction?',fontsize=15,weight='bold')
+    f.add_artist(Line2D([.015,.985],[.893,.893],transform=f.transFigure,color=theme.ink,lw=.75))
+    for i,t in enumerate(ex.tags):
+        x=.151+.281*i
+        ax=f.add_axes([x-.137,.250,.274,.534]);ax.axis('off')
+        ax.imshow(plt.imread(a.E/('plate_'+t+'.png')),interpolation='lanczos')
+        w=ex.get(ex.mesh,'Original',t)
+        txt(x,.815,('Earlier merger','Current merger')[i],weight='bold',fontsize=11.8)
+        txt(x,.222,f"{len(w['spans'])} walls, {ex.match(w)['tp']} matched",weight='bold',fontsize=10.7)
+        u=sensitivity.split(w)
+        txt(x,.158,f"Unmatched span  {u['unassigned_m']:.2f} m",fontsize=10.1)
+    f.legend(handles=[Patch(fc=c,label=l)for c,l in [('#308c97','Matched wall'),('#d88150','Unmatched wall')]],loc='center',bbox_to_anchor=(.289,.089),ncol=2,fontsize=9.7,handlelength=1.22)
+    ax=f.add_axes([.633,.244,.343,.514])
+    y=np.arange(2)
+    for i,t in enumerate(ex.tags):
+        v=[a.cr('Original',t)['obs_f1_100mm'],ex.err(ex.get(ex.mesh,'Original',t))]
+        ax.bar(y+(.355*i-.1775),v,width=.351,fc=[theme.navy,theme.sage][i],ec=theme.ink,lw=.52,hatch=['','///'][i],label=['Earlier','Current'][i])
+        for k,z in enumerate(v):ax.text(k+.355*i-.1775,z+1.6,f'{z:.2f}',ha='center',va='bottom',fontsize=9.6)
+    ax.grid(axis='y')
+    ax.legend(ncol=2,loc='lower center',bbox_to_anchor=(.5,1.03),fontsize=9.7,handlelength=1.3,handletextpad=.4)
+    ax.set(ylim=(0,92),yticks=range(0,81,20),ylabel='Percent',xticks=y,xticklabels=['Surface F1\nat 100 mm','Oriented span\nerror'])
+    ax.tick_params(labelsize=9.8)
+    txt(.5,.043,'CRAS Lab   ·   25 mm input   ·   61 reference walls   ·   25% mesh overlap   ·   Surface sampling seed 42',fontsize=9.1)
+    import transfer
+    sites=transfer.load()
+    count=sum(sites[j]['dmodel100']*sites[j]['derr']>0 for j in transfer.primary)
+    f.add_artist(Line2D([.015,.985],[.008,.008],transform=f.transFigure,color=theme.ink,lw=.55))
+    txt(.5,-.039,f'ISPRS   |   Higher observed surface F1 at 100 mm coincided with larger span error in {count} of 5 buildings.',fontsize=10.55,weight='bold')
+    for ext in ['pdf','png']:
+        f.savefig(folder/('graphical_abstract.'+ext),dpi=560,bbox_inches='tight',pad_inches=.058,**({'metadata':{'CreationDate':None}} if ext=='pdf' else {}))
     plt.close(f)
-
-
-if __name__ == "__main__":
-    build(Path(sys.argv[1]) if len(sys.argv) > 1 else Path("rendered"))
+if __name__=='__main__':build(Path(sys.argv[1]) if len(sys.argv)>1 else Path('rendered'))

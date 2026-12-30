@@ -20,7 +20,14 @@ parser.add_argument(
 parser.add_argument(
     "--rows", action="store_true", help="Print the regenerated table rows."
 )
+parser.add_argument("--solve", action="store_true",help="Repeat 92 one-to-one assignments with SciPy.")
 args = parser.parse_args()
+import extension
+extension.verify(args.solve)
+import sensitivity
+sensitivity.verify()
+import transfer
+transfer.verify(args.solve, args.tex.read_text() if args.tex else None)
 if (root / "SHA256SUMS").exists():
     for line in (root / "SHA256SUMS").read_text().splitlines():
         h, p = line.split("  ", 1)
@@ -151,7 +158,7 @@ for r in a.cm:
     near(200 * r["wall_tp"] / (61 + r["wall_pred"]), r["wall_f1_pct"])
     near(abs(r["wall_sum"] / r["gt_sum"] - 1) * 100, r["total_wall_len_err_pct"])
 express = a.read(data / "ifc_schema.csv")
-assert len(express) == 20 and all(r["issues"] == "0" for r in express)
+assert len(express) == 24 and all(r["issues"] == "0" for r in express)
 print(
     "Walls: accepted apartment pairs, excess candidates, CRAS assignments and extent errors."
 )
@@ -240,17 +247,23 @@ if args.tex:
         "PAIRROWS",
         "APTROWS",
         "CRASROWS",
+        "MESHROWS",
+        "LINKROWS",
         "CPUROWS",
         "GATEROWS",
         "BYTEROWS",
         "LONGROWS",
     ]
     tables = tex.split(r"\begin{table}")[1:]
-    assert len(tables) >= 10
+    assert len(tables) == 17
+    del tables[9]
     for i, key in enumerate(keys, 2):
         raw = tables[i - 1].split(r"\end{table}")[0]
         assert values[key] in raw, (i, key, "manuscript rows differ")
-    print("Source match: Table 1 counts and all data rows of Tables 2 to 10.")
+    for k,label in [('PARTROWS','mesh'),('SENSROWS','repeats')]:
+        body,=[s.split(r"\end{table}")[0] for s in tables if r"\label{tab:"+label+"}" in s.split(r"\end{table}")[0]]
+        assert values[k] in body,(k,"manuscript rows differ")
+    print("Source match: Table 1 counts and numerical data rows in Tables 2-10, A.11-A.13, B.15 and C.17.")
 if args.rows:
     for key, v in values.items():
         if key.endswith("ROWS"):

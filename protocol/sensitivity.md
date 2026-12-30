@@ -1,0 +1,23 @@
+# Diagnostics on existing models
+
+The [first work note](ADDITIONAL_CHECKS.md) followed the original analysis. When the first case changed direction after resampling, we [extended the numerical check](EXPANDED_CHECK.md) to all seven fixed pairs. Both decisions were post hoc. These analyses did not add buildings, change registrations, reconstruct new models or repeat preprocessing timings.
+
+## Span and assignment
+
+Each row of [span_partition.csv](../data/span_partition.csv) describes one export at one minimum overlap. There are 14 exports and three cutoffs. Per-model oriented spans are the longer sides of the minimum-area horizontal rectangles. Use zero-based prediction indices in [wall_mesh.jsonl](../data/wall_mesh.jsonl). A prediction is eligible if at least one reference reaches the cutoff. A matched prediction belongs to an accepted pair. The unmatched total combines eligible but unassigned predictions with those having no eligible candidate. These two subsets are disjoint. A wall in either subset might be a fragment, duplicate, alignment error or representational difference. The assignment alone cannot distinguish these possibilities.
+
+The 25% threshold is the original mesh rule in the laboratory follow-up. The sensitivity cutoffs are 10% and 50%. The 150 mm distance is fixed. Table 8 uses all three settings. Figure 16 uses the unrounded wall instance F1 computed from counts, so subtracting two rounded entries may differ by 0.01 percentage points. The other surface contrasts in Figure 16 are the archived seed-42 values. The span totals do not depend on assignment.
+
+[Apartment spans](../data/apartment_spans.csv) use all reloaded wall geometries in two original reference IFC files and eight exports, read in world coordinates. Translation of the references has no effect on these spans. The two per-room records in each apartment have identical span arrays and appear once in Table 5. The references are 29 walls in C and 37 in D. Recompute each sum using the individual unrounded metre values, divide by the corresponding reference sum, subtract one, take the absolute value and multiply by 100. C and D are development apartments. The apartment workflows use room boundaries and differ from CRAS tiling. The comparison is descriptive. No footprint coordinates for the apartments are included.
+
+## Surface sampling
+
+[Full-input control](../data/surface_resampling.csv) uses fresh IFC reference geometry. [All seven pairs](../data/surface_panel.csv) use the original reference triangle cache for speed. Both paths use fixed input voxels, saved registration and the same two full-input exports. Counts for their common case agree at every seed and both distances. The full-input control rows therefore enter summaries only once.
+
+Each of seven inputs has two mergers, 31 seeds and two tolerances (868 rows). The recorded seed 42 must reproduce Tables 6 and 8 to two decimals before checking seeds 0 through 29. For each seed use the same reference samples and visibility mask for all predictions. Sample by triangle area at 120 points per square metre, bounded to 8,000–30,000, initializing the sampler with that seed for each mesh. Restrict reference recall queries to points within 150 mm of the full input. Use all predicted samples for precision. Query unsigned nearest-triangle distances with Open3D. For each distance threshold, precision is hp/np and recall is hr/nr. F1 in percent is 200 hp hr / (hp nr + hr np). ref_total is the number of reference samples before masking.
+
+Table B.15 summarizes 30 paired differences (current minus earlier) using unrounded scores. SD is the sample standard deviation across draws and n+ counts positive differences. Ranges are empirical extrema. They do not estimate generalization across buildings. Seeds vary only surface sampling. The mesh assignment samples, model geometry, registration and preprocessing are held fixed. Neither an equivalence test nor independent building replication is implied.
+
+## Reproducibility boundary
+
+[Standalone arithmetic](../sensitivity.py) reads the included records and needs only Python. [Geometry measurements](fixed_checks.py) and [panel expansion](all_fixed.py) document the analysis executed in the local study. As with the earlier wrappers, running them requires the development modules under code, the original and exported models, point cache, aligned reference cache, input/output directories and sibling review/data directory. These are not all distributed here. See [file digests](extension_hashes.json), [control geometry inputs](fixed_inputs.json) and [export digests](../data/ifc_schema.csv). The full panel used the recorded reference cache SHA-256 36208c6c8d9c001ba6a316449bfe057b60e214f7ff03479ca868f7dea9289708.
