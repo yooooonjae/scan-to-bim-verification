@@ -1,0 +1,6 @@
+numpy==2.3.5
+scipy==1.17.0
+ifcopenshell==0.8.5
+shapely==2.2.0
+matplotlib==3.10.8
+# mesh_check.py, case_views.py and cras_views.py additionally need open3d==0.20.0 (platform-specific).
