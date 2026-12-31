@@ -1,0 +1,5 @@
+site,model,side,code,lower,one,upper,group_mm,shared
+GM,P,ref,A,0,0,2608,2608,2608
+GM,P,ref,B,0,2608,2608,2608,2608
+UVigo,C,pred,A,506,506,7683,8066,7177
+UVigo,C,pred,B,383,7560,7560,8066,7177
